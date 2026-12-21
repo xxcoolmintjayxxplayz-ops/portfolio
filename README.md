@@ -1,2 +1,5 @@
-# portfolio
-Jayden Yap Huang Jun — Architectural Technology &amp; Building Services Portfolio
+# Jayden Yap Huang Jun — Portfolio
+
+Architectural Technology & Building Services Portfolio.
+
+**Live site:** https://xxcoolmintjayxxplayz-ops.github.io/portfolio/
